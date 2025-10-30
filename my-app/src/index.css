@@ -1,0 +1,367 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Mono", monospace;
+}
+
+
+.loginContainer{
+  border: 2px solid;
+  width: 70vw;
+  height: 80vh;
+  display: flex;
+  border-radius: 20px;
+
+}
+
+
+.signupbtn{
+  padding: 10px 40px;
+  
+}
+
+input{
+
+  height: 40px;
+  outline: none;
+  border-radius: 15px;
+  padding-left: 5px;
+}
+.container{
+  background-color: rgb(184,206,228);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo{
+  font-size: 1.5rem;
+  font-weight: 900;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  align-items: center;
+
+  
+}
+nav .link{
+  text-decoration: none;
+  color: white;
+}
+.navcomp{
+  background-color: black;
+  border-radius: 20px;
+  padding: 10px 20px;
+  transition: all 0.2s ease-in-out;
+}
+.navcomp:hover{
+  transform: translateY(-5px);
+}
+
+
+
+.homepage .img{
+  background-image: url("https://static.vecteezy.com/system/resources/thumbnails/008/969/361/small_2x/multi-layers-gray-blue-dark-texture-3d-papercut-layers-in-gradient-banner-abstract-paper-cut-art-background-design-for-website-template-topography-map-concept-or-smooth-origami-paper-cut-vector.jpg");
+  background-size: cover;     
+  background-position: center;     
+  background-repeat: no-repeat;
+  height: 640px;
+  width: 100vw;
+  color: white;
+  font-size: 2rem;
+  position: relative;
+  object-fit: cover;
+}
+.img .potential{
+  position: absolute;
+  top: 100px;
+  right: 50px;
+}
+.deakintxt{
+  font-size: 1.4rem;
+  position: absolute;
+  top: 150px;
+  right: 265px;
+}
+
+.plansBody{
+   background: linear-gradient(to right, #E6E0F9, #F7F4FC);
+   height: 100vh;
+   width: 100vw;
+}
+
+.head{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.plansBody .title{
+  font-size: 36px;
+  font-weight: 900;
+}
+.desc p{
+  padding-bottom: 5px;
+  text-align: center;
+  color: rgb(115, 109, 109);
+}
+
+.timeline{
+  display: flex;
+  background-color: white;
+  width: 25%;
+  height: 40px;
+  justify-content: space-between;
+  border-radius: 20px;
+  align-items: center;
+  padding-left: 5px;
+  padding-right: 5px;
+  
+}
+
+.timeline button{
+  width: 48%;
+  height: 80%;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+}
+
+/* .timeline button:hover{
+  background-color: rgb(131,95,232);
+  color: white;
+} */
+
+.mnthbtn{
+  color: white;
+  background-color: rgb(131,95,232);
+}
+.anualbtn{
+  background-color: white;
+  color: black;
+}
+
+.planscard{
+  border-radius: 20px;
+  height: 60vh;
+  width: 20vw;
+  background-color: white;
+  padding-left: 20px;
+  padding-top: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease-in-out;
+  
+}
+.planscard:hover{
+  transform: translateY(-5px);
+}
+.planscard .name{
+  background-color: rgb(131,95,232);
+  width:fit-content ;
+  padding: 5px 10px;
+  border-radius: 20px;
+  color: white;
+}
+
+.planscard .desc{
+  color: rgb(115, 109, 109);
+  font-size: 0.9rem;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  line-height: 1.4;
+  margin-right: 20px;
+
+}
+.planscard .prizing .amount{
+  font-size: 2.2rem;
+}
+.prizing .time{
+  font-size: 0.9rem;
+  color: rgb(115, 109, 109);
+}
+.prizing{
+  margin-bottom: 20px;
+}
+.planscard ul li{
+  list-style: none;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+}
+
+.planscard ul{
+ 
+  height: 180px;
+}
+
+.checkoutbtn{
+  height: 40px;
+  border: 1px solid rgb(166, 153, 153);
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: white;
+  width: 100%;
+}
+.checkout{
+  margin-right: 20px;
+}
+.cards{
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+.success{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+  gap: 20px;
+}
+.success .img{
+  border: 1px solid green;
+  width: fit-content;
+  padding: 50px;
+  border-radius: 50%;
+}
+.success span{
+  font-size: 2rem;
+  letter-spacing: 2px;
+  margin-right: 5px;
+  word-spacing: 13px;
+}
+.success .link{
+  text-decoration: none;
+  color: grey;  
+  font-size: 14px;
+}
+.cancel{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+  gap: 20px;
+}
+.cancel .link{
+  text-decoration: none;
+  color: grey;
+  font-size: 14px;
+}
+.cancel span{
+  font-size: 2rem;
+  letter-spacing: 2px;
+  margin-right: 5px;
+  
+}
+
+
+
+.UploadFile{
+  padding-left: 20px;
+  display: flex;
+  justify-content: space-between;
+  padding-right: 20px;
+  align-items: center;
+}
+
+.UploadFile button{
+  padding: 10px 20px;
+  cursor: pointer;
+
+}
+.title{
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+    font-weight: 700;
+    align-items: center;
+     margin-bottom: 20px;
+}
+
+/* src/components/Loading.css */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh; /* Full viewport height for a full-screen loader */
+  background-color: #f0f0f0; /* Light background, adjust to match your theme */
+  font-family: Arial, sans-serif;
+}
+
+.spinner {
+  border: 8px solid #f3f3f3; /* Light grey */
+  border-top: 8px solid #3498db; /* Blue, or match Deakin's colors */
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+p {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #333;
+}
+
+.darkmode{
+  background-color: black;
+  color: white;
+}
+.toggle-container {
+  width: 60px;
+  height: 30px;
+  background-color: #ccc;
+  border-radius: 30px;
+  padding: 3px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.3s;
+}
+
+.toggle-container:hover {
+  background-color: #bbb;
+}
+.toggle-circle {
+  width: 24px;
+  height: 24px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+.toggle-circle.dark {
+  transform: translateX(30px);
+  background-color: #333;
+}
+.postquestion{
+  height: 100vh;
+  width: 60vw;
+  margin: 0 auto;
+  padding-top: 20px;
+}
+.nocodeprem{
+  color: grey;
+  font-size: 0.9rem;
+}
+
+.premiumTheme{
+  background: linear-gradient(to right, #E6E0F9, #F7F4FC);
+}
+
+

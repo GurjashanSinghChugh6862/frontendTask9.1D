@@ -1,0 +1,17 @@
+.left{
+    height: 100%;
+    width: 60%;
+    background-color: rgb(5,111,222);
+    border-radius: 20px 0px 0px 20px;
+
+}
+
+.right{
+    background-color: white;
+    border-radius: 0px 20px 20px 0px;
+    justify-content: center;
+    width: 40%;
+    padding: 0px 20px;
+    padding-top: 150px;
+    
+}
