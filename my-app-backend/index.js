@@ -1,5 +1,5 @@
 const express = require("express")
-const stripe = require("stripe")("sk_test_51SEk8ZDr2CyjyfRr6tfagvhFUMNULbkUjMvdcl8HzS0xil2BEvSibosUT9fWdO8HkYkDRfiyKIDX61OvPtZVQYJv00VxXvtjv9") 
+const stripe = require("stripe")("") 
 const cors = require("cors")
 
 
